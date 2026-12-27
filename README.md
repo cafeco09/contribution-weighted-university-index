@@ -18,7 +18,7 @@ The results show that weighting contribution (alumni + research) more heavily se
 
 This is a purely hypothetical exercise, not an evaluation of any real ranking system.
 
-| Aspect | Typical existing rankings | This hypothetical index |
+| Aspect | existing rankings | This hypothetical index |
 |--------|---------------------------|-------------------------|
 | Main focus | Reputation, selectivity, resources, research volume | Contribution (alumni field impact + research) |
 | Alumni | Usually giving rate, or Nobel/Fields alumni in ARWU (~10%) | Explicit weight on alumni field contribution |
