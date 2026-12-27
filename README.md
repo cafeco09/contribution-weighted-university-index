@@ -14,6 +14,21 @@ Both alumni contribution and research output were linked to better ranks. Teachi
 
 The results show that weighting contribution (alumni + research) more heavily separates a clear top tier while leaving most other universities statistically close together. Small score differences do not always support fine ranking distinctions once uncertainty is considered. The exercise also shows how sensitive rankings are to the weights chosen and why statistical checks are useful when interpreting the results.
 
+## Hypothetical Comparison with Existing Rankings
+
+This is a purely hypothetical exercise, not an evaluation of any real ranking system.
+
+| Aspect | Typical existing rankings | This hypothetical index |
+|--------|---------------------------|-------------------------|
+| Main focus | Reputation, selectivity, resources, research volume | Contribution (alumni field impact + research) |
+| Alumni | Usually giving rate, or Nobel/Fields alumni in ARWU (~10%) | Explicit weight on alumni field contribution |
+| Surveys | Often used | Not used |
+| Statistical adjustment | Rarely applied | Pairwise tests + Bonferroni correction |
+| Uncertainty | Not shown | Overlapping intervals treated as effectively tied |
+
+The exercise simply tests what happens when contribution is weighted more heavily and statistical checks are applied. It is not a critique of current methodologies.
+
 ## Files
 
 - `data/university_synthetic_plus_ml_forecast.csv` — Synthetic (2026–2030) + ML forecast (2031–2036) data
+- `STATISTICAL_ANALYSIS.md` — Detailed statistical results
